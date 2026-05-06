@@ -1,4 +1,5 @@
 require "tempfile"
+require "stringio"
 
 class Kamal::Cli::Env < Kamal::Cli::Base
   desc "push", "Push the env file to the remote hosts"

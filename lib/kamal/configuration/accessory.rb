@@ -1,3 +1,6 @@
+require "stringio"
+require "erb"
+
 class Kamal::Configuration::Accessory
   delegate :argumentize, :optionize, to: Kamal::Utils
 

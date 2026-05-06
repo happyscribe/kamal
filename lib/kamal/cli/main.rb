@@ -1,3 +1,5 @@
+require "erb"
+
 class Kamal::Cli::Main < Kamal::Cli::Base
   desc "setup", "Setup all accessories, push the env, and deploy app to servers"
   def setup
